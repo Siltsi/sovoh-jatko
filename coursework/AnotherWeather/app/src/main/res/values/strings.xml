@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">AnotherWeather</string>
+
+    <string name="change_city">Locations</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="search">Search</string>
+
+    <string name="hourly">Hourly</string>
+    <string name="details">Details</string>
+    <string name="feels_like">Feels like</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind">Wind</string>
+    <string name="pressure">Pressure</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+    <string name="weekly_forecast">7-day forecast</string>
+    <string name="now">Now</string>
+    <string name="today">Today</string>
+    <string name="weather_loading">Loading weather…</string>
+    <string name="weather_load_error">Could not load weather. Check your connection and try again.</string>
+    <string name="city_not_found">We couldn’t find that city.</string>
+    <string name="retry">Retry</string>
+    <string name="refresh_weather">Refresh weather</string>
+    <string name="find_another_city">Find another location</string>
+    <string name="wind_direction">Wind direction</string>
+    <string name="wind_gusts">Wind gusts</string>
+    <string name="cloud_cover">Cloud cover</string>
+    <string name="precipitation">Precipitation</string>
+    <string name="high_low_temp">H %1$s  L %2$s</string>
+
+    <string name="weather_clear">Clear sky</string>
+    <string name="weather_mainly_clear">Mainly clear</string>
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <string name="weather_overcast">Overcast</string>
+    <string name="weather_fog">Foggy</string>
+    <string name="weather_drizzle">Drizzle</string>
+    <string name="weather_freezing_rain">Freezing rain</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_snow">Snowfall</string>
+    <string name="weather_showers">Rain showers</string>
+    <string name="weather_thunderstorm">Thunderstorm</string>
+    <string name="weather_cloudy">Cloudy</string>
+
+    <string name="search_title">Locations</string>
+    <string name="search_subtitle">Choose or add a city</string>
+    <string name="search_hint">Search or add a city</string>
+    <string name="current_location">Current location</string>
+    <string name="saved_cities">Saved cities</string>
+    <string name="selected_city_badge">Selected</string>
+
+    <string name="settings_subtitle">Theme, language &amp; units</string>
+    <string name="theme_section">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_section">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_finnish">Suomi</string>
+    <string name="localization_section">Localization &amp; Units</string>
+    <string name="temperature_unit">Temperature</string>
+    <string name="wind_unit">Wind speed</string>
+    <string name="time_format">Time format</string>
+    <string name="time_24h">24-hour</string>
+    <string name="time_12h">12-hour</string>
+    <string name="remove_favorite">Remove favorite</string>
+    <string name="add_favorite">Add favorite</string>
+    <string name="temperature_section">Temperature unit</string>
+    <string name="speed_section">Speed unit</string>
+    <string name="time_section">Time format</string>
+    <string name="unit_section">Units</string>
+    <string name="selected_city">Selected city</string>
+</resources>

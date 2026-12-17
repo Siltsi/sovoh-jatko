@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">AnotherWeather</string>
+
+    <string name="change_city">Vaihda kaupunki</string>
+    <string name="settings">Asetukset</string>
+    <string name="back">Takaisin</string>
+    <string name="search">Hae</string>
+
+    <string name="hourly">Tunneittain</string>
+    <string name="details">Tarkemmat tiedot</string>
+    <string name="feels_like">Tuntuu kuin</string>
+    <string name="humidity">Kosteus</string>
+    <string name="wind">Tuuli</string>
+    <string name="pressure">Ilmanpaine</string>
+    <string name="sunrise">Auringonnousu</string>
+    <string name="sunset">Auringonlasku</string>
+    <string name="weekly_forecast">Viikon ennuste</string>
+    <string name="now">Nyt</string>
+    <string name="today">Tänään</string>
+    <string name="weather_loading">Haetaan säätietoja…</string>
+    <string name="weather_load_error">Säätietojen haku epäonnistui. Tarkista yhteys ja yritä uudelleen.</string>
+    <string name="city_not_found">Kaupunkia ei löytynyt.</string>
+    <string name="retry">Yritä uudelleen</string>
+    <string name="refresh_weather">Päivitä sää</string>
+    <string name="find_another_city">Etsi toinen sijainti</string>
+    <string name="wind_direction">Tuulen suunta</string>
+    <string name="wind_gusts">Puuskat</string>
+    <string name="cloud_cover">Pilvipeite</string>
+    <string name="precipitation">Sademäärä</string>
+    <string name="high_low_temp">Y %1$s  A %2$s</string>
+
+    <string name="weather_clear">Selkeää</string>
+    <string name="weather_mainly_clear">Melko selkeää</string>
+    <string name="weather_partly_cloudy">Puolipilvistä</string>
+    <string name="weather_overcast">Pilvistä</string>
+    <string name="weather_fog">Sumuista</string>
+    <string name="weather_drizzle">Tihkusadetta</string>
+    <string name="weather_freezing_rain">Jäätävää sadetta</string>
+    <string name="weather_rain">Sadetta</string>
+    <string name="weather_snow">Lumisadetta</string>
+    <string name="weather_showers">Sadekuuroja</string>
+    <string name="weather_thunderstorm">Ukkosta</string>
+    <string name="weather_cloudy">Pilvistä</string>
+
+    <string name="search_title">Sijainnit</string>
+    <string name="search_subtitle">Valitse tai lisää kaupunki</string>
+    <string name="search_hint">Hae tai lisää kaupunki</string>
+    <string name="current_location">Nykyinen sijainti</string>
+    <string name="saved_cities">Tallennetut kaupungit</string>
+    <string name="selected_city_badge">Valittu</string>
+    <string name="selected_city">Valittu kaupunki</string>
+
+    <string name="settings_subtitle">Teema, kieli ja yksiköt</string>
+    <string name="theme_section">Teema</string>
+    <string name="theme_system">Järjestelmä</string>
+    <string name="theme_light">Vaalea</string>
+    <string name="theme_dark">Tumma</string>
+    <string name="language_section">Kieli</string>
+    <string name="language_system">Järjestelmän oletus</string>
+    <string name="language_english">English</string>
+    <string name="language_finnish">Suomi</string>
+    <string name="localization_section">Lokalisointi ja yksiköt</string>
+    <string name="temperature_unit">Lämpötila</string>
+    <string name="wind_unit">Tuulennopeus</string>
+    <string name="time_format">Kellonaika</string>
+    <string name="time_24h">24 tuntia</string>
+    <string name="time_12h">12 tuntia</string>
+</resources>
